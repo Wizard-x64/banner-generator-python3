@@ -41,8 +41,7 @@ success = green + '[' + white + '√' + green + '] '
 error = red + '[' + white + '!' + red + '] '
 pw= yellow + '\n[' + white + '+' +yellow + ']'+' Please Wait!'
 
-# Universal clear
-os.system('cls' if os.name == 'nt' else 'clear')
+os.system('clear')
 
 logo = blue + '''
 ██████╗░░█████╗░███╗░░██╗███╗░░██╗███████╗██████╗░
